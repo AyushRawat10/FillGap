@@ -94,7 +94,7 @@ const Dashboard = () => {
               <div className="fgid-panel-header">
                 <div className="fgid-panel-title">
                   <Briefcase size={18} />
-                  <span>Target Job Descrfgidtion</span>
+                  <span>Target Job Description</span>
                 </div>
                 <span className="fgid-badge fgid-badge-required">REQUIRED</span>
               </div>
@@ -148,7 +148,7 @@ const Dashboard = () => {
               </div>
 
               <div className="fgid-subhead-row">
-                <span className="fgid-subhead">Quick Self-Descrfgidtion</span>
+                <span className="fgid-subhead">Quick Self-Description</span>
               </div>
 
               <textarea

@@ -53,7 +53,7 @@ const emailVerificationMailgenContent = (username, verificationUrl) => {
                 instructions:
                     "Click the button below to verify your email address:",
                 button: {
-                    color: "#FF6B00",
+                    color: "#e11d1d",
                     text: "verify",
                     link: verificationUrl,
                 },
@@ -79,7 +79,7 @@ const forgotPasswordMailgenContent = (username, forgotPasswordUrl) => {
             action: {
                 instructions: "Click the button below to reset your password:",
                 button: {
-                    color: "#FF6B00",
+                    color: "#e11d1d",
                     text: "Reset Password",
                     link: forgotPasswordUrl,
                 },
