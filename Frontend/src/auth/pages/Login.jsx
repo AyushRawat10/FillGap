@@ -73,7 +73,9 @@ const Login = () => {
     <div className="fgl-page">
       {/* Nav */}
       <nav className="fgl-nav">
-        <div className="fgl-logo">FILL GAP</div>
+        <div className="fgl-logo">
+          FILL <span className="fgl-logo-gap">GAP</span>
+        </div>
 
         <div className="fgl-nav-actions">
           <Link to="/register" className="fgl-signin-link">
@@ -157,7 +159,9 @@ const Login = () => {
 
       {/* Footer */}
       <footer className="fgl-footer">
-        <div className="fgl-logo">FILL GAP</div>
+        <div className="fgl-logo">
+          FILL <span className="fgl-logo-gap">GAP</span>
+        </div>
         <div className="fgl-footer-right">
           <div className="fgl-footer-links">
             <Link to="/privacy">Privacy</Link>

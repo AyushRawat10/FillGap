@@ -1,29 +1,43 @@
-
 .fgl-page {
   min-height: 100vh;
   width: 100%;
-  background-color: #0d0806;
-  color: #f2e9e4;
+  background-color: #120e0d;
+  color: #f5ece9;
   display: flex;
   flex-direction: column;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-family: "Radio Canada Big", sans-serif;
 }
 
-/* Nav */
 .fgl-nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 20px 40px;
-  border-bottom: 1px solid #2a1b16;
+  border-bottom: 1px solid #342e2c;
 }
 
 .fgl-logo {
   font-size: 20px;
   font-weight: 700;
   letter-spacing: 0.5px;
-  color: #f4a58a;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;;
+  color: #f5ece9;
+  font-family: "Jost", sans-serif;
+}
+
+.fgl-logo-gap {
+  position: relative;
+  display: inline-block;
+}
+
+.fgl-logo-gap::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 2px;
+  background-color: #fb6a4c;
+  border-radius: 2px;
 }
 
 .fgl-nav-actions {
@@ -34,36 +48,35 @@
 
 .fgl-signin-link {
   font-size: 14px;
-  color: #e7d9d2;
+  color: #a89e9b;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .fgl-signin-link:hover {
-  color: #ffffff;
+  color: #fb6a4c;
 }
 
 .fgl-btn-primary {
-  background-color: #d81f1f;
-  color: #ffffff;
+  background-color: #82aaf2;
+  color: #101a2b;
   font-weight: 600;
   font-size: 14px;
   padding: 8px 20px;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .fgl-btn-primary:hover {
-  background-color: #b81717;
+  background-color: #a5c3fa;
 }
 
 .fgl-btn-primary:active {
   transform: scale(0.95);
 }
 
-/* Main */
 .fgl-main {
   flex: 1;
   display: flex;
@@ -71,30 +84,36 @@
   justify-content: center;
   padding: 80px 16px;
   background:
-    radial-gradient(ellipse 600px 500px at 50% 20%, rgba(120, 20, 10, 0.35), transparent 70%),
-    #0d0806;
+    radial-gradient(
+      ellipse 600px 500px at 50% 20%,
+      rgba(130, 170, 242, 0.10),
+      transparent 70%
+    ),
+    #120e0d;
 }
 
 .fgl-card {
   width: 100%;
   max-width: 420px;
-  background-color: #150d0a;
-  border: 1px solid #2a1b16;
+  background-color: #171211;
+  border: 1px solid #342e2c;
   border-radius: 12px;
   padding: 40px;
-  box-shadow: 0 0 40px rgba(180, 30, 20, 0.12);
+  box-shadow: 0 0 40px rgba(130, 170, 242, 0.06);
 }
 
 .fgl-title {
+  font-family: "Jost", sans-serif;
   font-size: 30px;
   font-weight: 700;
   text-align: center;
   margin: 0 0 12px;
+  color: #f5ece9;
 }
 
 .fgl-subtitle {
   text-align: center;
-  color: #b3a39b;
+  color: #a89e9b;
   font-size: 14px;
   margin: 0 0 32px;
   line-height: 1.6;
@@ -115,7 +134,7 @@
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.5px;
-  color: #d8cbc4;
+  color: #d5cbc7;
   margin-bottom: 8px;
 }
 
@@ -132,32 +151,32 @@
 
 .fgl-forgot-link {
   font-size: 12px;
-  color: #f4623a;
+  color: #82aaf2;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .fgl-forgot-link:hover {
-  color: #f4a58a;
+  color: #a5c3fa;
 }
 
 .fgl-input-wrap {
   display: flex;
   align-items: center;
   gap: 12px;
-  background-color: #0d0806;
-  border: 1px solid #2a1b16;
-  border-radius: 6px;
+  background-color: #120e0d;
+  border: 1px solid #342e2c;
+  border-radius: 8px;
   padding: 12px;
   transition: border-color 0.2s ease;
 }
 
 .fgl-input-wrap:focus-within {
-  border-color: #f4623a;
+  border-color: #82aaf2;
 }
 
 .fgl-icon {
-  color: #6b5c54;
+  color: #817875;
   flex-shrink: 0;
 }
 
@@ -167,17 +186,18 @@
   outline: none;
   font-size: 14px;
   width: 100%;
-  color: #f2e9e4;
+  color: #f5ece9;
+  font-family: inherit;
 }
 
 .fgl-input::placeholder {
-  color: #5c4d46;
+  color: #746b68;
 }
 
 .fgl-eye-btn {
   background: none;
   border: none;
-  color: #6b5c54;
+  color: #817875;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -185,32 +205,27 @@
 }
 
 .fgl-eye-btn:hover {
-  color: #b3a39b;
+  color: #82aaf2;
 }
 
 .fgl-signin-btn {
   margin-top: 4px;
-  background-color: #e11d1d;
-  color: #ffffff;
+  background-color: #f5ece9;
+  color: #101a2b;
   font-weight: 700;
   font-size: 14px;
   letter-spacing: 0.5px;
   padding: 12px;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-.fgl-signin-btn:hover {
-  background-color: #c81818;
-}
-
 .fgl-signin-btn:active {
-  transform: scale(0.95)
+  transform: scale(0.95);
 }
 
-/* Divider */
 .fgl-divider {
   display: flex;
   align-items: center;
@@ -221,17 +236,16 @@
 .fgl-divider-line {
   flex: 1;
   height: 1px;
-  background-color: #2a1b16;
+  background-color: #342e2c;
 }
 
 .fgl-divider span {
   font-size: 12px;
-  color: #6b5c54;
+  color: #817875;
   letter-spacing: 0.5px;
   white-space: nowrap;
 }
 
-/* Social buttons */
 .fgl-social-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -243,42 +257,41 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  border: 1px solid #2a1b16;
-  background-color: #1a110d;
-  border-radius: 6px;
+  border: 1px solid #342e2c;
+  background-color: #1f1b19;
+  border-radius: 8px;
   padding: 12px;
   font-size: 14px;
   font-weight: 500;
-  color: #f2e9e4;
+  color: #f5ece9;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .fgl-social-btn:hover {
-  background-color: #20150f;
+  background-color: #292321;
+  border-color: #82aaf2;
 }
 
-/* Signup text */
 .fgl-signup-text {
   text-align: center;
   font-size: 14px;
-  color: #b3a39b;
+  color: #a89e9b;
   margin: 28px 0 0;
 }
 
 .fgl-signup-link {
-  color: #f4623a;
+  color: #82aaf2;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .fgl-signup-link:hover {
-  color: #f4a58a;
+  color: #a5c3fa;
 }
 
-/* Footer */
 .fgl-footer {
-  border-top: 1px solid #2a1b16;
+  border-top: 1px solid #342e2c;
   padding: 32px 40px;
   display: flex;
   align-items: center;
@@ -298,7 +311,7 @@
   display: flex;
   gap: 24px;
   font-size: 14px;
-  color: #b3a39b;
+  color: #a89e9b;
 }
 
 .fgl-footer-links a {
@@ -308,28 +321,27 @@
 }
 
 .fgl-footer-links a:hover {
-  color: #ffffff;
+  color: #82aaf2;
 }
 
 .fgl-copyright {
   font-size: 12px;
-  color: #6b5c54;
+  color: #746b68;
   margin: 0;
 }
 
-/* Back link */
 .fgl-back-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #8a6f6f;
+  color: #a89e9b;
   font-size: 13px;
   text-decoration: none;
   margin-bottom: 16px;
 }
 
 .fgl-back-link:hover {
-  color: #f0e6e6;
+  color: #82aaf2;
 }
 
 .fgl-card-center {
@@ -345,11 +357,10 @@
 }
 
 .fgl-verify-icon-error {
-  color: #ff6b6b;
+  color: #fb6a4c;
   margin-bottom: 12px;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .fgl-nav-links {
     display: none;

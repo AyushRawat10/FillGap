@@ -10,7 +10,9 @@ const Landing = () => {
     <div className="fgland-page">
       {/* Nav */}
       <nav className="fgland-nav">
-        <div className="fgland-logo">FILL GAP</div>
+        <div className="fgland-logo">
+          FILL <span className="fgland-logo-gap">GAP</span>
+        </div>
 
         <div className="fgland-nav-actions">
           <Link to="/login">
@@ -34,7 +36,7 @@ const Landing = () => {
             <em>Fill</em>
           </span>{" "}
           the{" "}
-          <span className="fgland-title-red">
+          <span className="fgland-title-blue">
             <em>Gap</em>
           </span>{" "}
           Between Your Resume and Your Dream Job.
@@ -69,7 +71,9 @@ const Landing = () => {
       {/* Footer */}
       <footer className="fgland-footer">
         <div>
-          <div className="fgland-logo">FILL GAP</div>
+          <div className="fgland-logo">
+            FILL <span className="fgland-logo-gap">GAP</span>
+          </div>
           <p className="fgland-footer-tagline">
             Forging the next generation of high-
             <br />

@@ -1,29 +1,43 @@
-
 .fgr-page {
   min-height: 100vh;
   width: 100%;
-  background-color: #0d0806;
-  color: #f2e9e4;
+  background-color: #120e0d;
+  color: #f5ece9;
   display: flex;
   flex-direction: column;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-family: "Radio Canada Big", sans-serif;
 }
 
-/* Nav */
 .fgr-nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 20px 40px;
-  border-bottom: 1px solid #2a1b16;
+  border-bottom: 1px solid #342e2c;
 }
 
 .fgr-logo {
   font-size: 20px;
   font-weight: 700;
   letter-spacing: 0.5px;
-  color: #f4a58a;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;;
+  color: #f5ece9;
+  font-family: "Jost", sans-serif;
+}
+
+.fgr-logo-gap {
+  position: relative;
+  display: inline-block;
+}
+
+.fgr-logo-gap::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 2px;
+  background-color: #fb6a4c;
+  border-radius: 2px;
 }
 
 .fgr-nav-actions {
@@ -34,36 +48,35 @@
 
 .fgr-signin-link {
   font-size: 14px;
-  color: #e7d9d2;
+  color: #a89e9b;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .fgr-signin-link:hover {
-  color: #ffffff;
+  color: #82aaf2;
 }
 
 .fgr-btn-primary {
-  background-color: #d81f1f;
-  color: #ffffff;
+  background-color: #82aaf2;
+  color: #101a2b;
   font-weight: 600;
   font-size: 14px;
   padding: 8px 20px;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .fgr-btn-primary:hover {
-  background-color: #b81717;
+  background-color: #a5c3fa;
 }
 
 .fgr-btn-primary:active {
   transform: scale(0.95);
 }
 
-/* Main */
 .fgr-main {
   flex: 1;
   display: grid;
@@ -72,11 +85,14 @@
   align-items: center;
   padding: 100px 80px;
   background:
-    radial-gradient(ellipse 700px 600px at 15% 30%, rgba(120, 20, 10, 0.35), transparent 70%),
-    #0d0806;
+    radial-gradient(
+      ellipse 700px 600px at 15% 30%,
+      rgba(130, 170, 242, 0.10),
+      transparent 70%
+    ),
+    #120e0d;
 }
 
-/* Hero left */
 .fgr-hero {
   max-width: 560px;
 }
@@ -85,9 +101,9 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background-color: rgba(120, 20, 10, 0.25);
-  border: 1px solid #4a2018;
-  color: #f4a58a;
+  background-color: rgba(130, 170, 242, 0.08);
+  border: 1px solid rgba(130, 170, 242, 0.35);
+  color: #82aaf2;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.5px;
@@ -100,25 +116,32 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background-color: #f4623a;
+  background-color: #fb6a4c;
 }
 
 .fgr-hero-title {
+  font-family: "Jost", sans-serif;
   font-size: 52px;
   font-weight: 800;
   line-height: 1.1;
   margin: 0 0 24px;
+  color: #f5ece9;
 }
 
-.fgr-hero-title em {
-  color: #f4a58a;
+.fgr-hero-title-red {
+  color: #fb6a4c;
+  font-style: italic;
+}
+
+.fgr-hero-title-blue {
+  color: #82aaf2;
   font-style: italic;
 }
 
 .fgr-hero-text {
   font-size: 16px;
   line-height: 1.7;
-  color: #b3a39b;
+  color: #a89e9b;
   margin: 0 0 36px;
 }
 
@@ -134,49 +157,64 @@
   gap: 14px;
 }
 
-.fgr-feature-icon {
+.fgr-feature-icon-red {
   width: 40px;
   height: 40px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #1a110d;
-  border: 1px solid #2a1b16;
+  background-color: #1f1b19;
+  border: 1px solid #342e2c;
   border-radius: 8px;
-  color: #f4623a;
+  color: #fb6a4c;
+}
+
+.fgr-feature-icon-blue {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1f1b19;
+  border: 1px solid #342e2c;
+  border-radius: 8px;
+  color: #82aaf2;
 }
 
 .fgr-feature-title {
   font-size: 15px;
   font-weight: 700;
   margin-bottom: 2px;
+  color: #f5ece9;
 }
 
 .fgr-feature-desc {
   font-size: 14px;
-  color: #b3a39b;
+  color: #a89e9b;
   line-height: 1.5;
 }
 
-/* Right card */
 .fgr-card {
-  background-color: #150d0a;
-  border: 1px solid #4a2018;
+  background-color: #171211;
+  border: 1px solid #342e2c;
   border-radius: 12px;
   padding: 40px;
-  box-shadow: 0 0 40px rgba(180, 30, 20, 0.12);
+  box-shadow: 0 0 40px rgba(130, 170, 242, 0.06);
 }
 
 .fgr-card-title {
+  font-family: "Jost", sans-serif;
   font-size: 24px;
   font-weight: 700;
   margin: 0 0 8px;
+  color: #f5ece9;
 }
 
 .fgr-card-subtitle {
   font-size: 14px;
-  color: #b3a39b;
+  color: #a89e9b;
   margin: 0 0 28px;
 }
 
@@ -195,7 +233,7 @@
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.5px;
-  color: #d8cbc4;
+  color: #d5cbc7;
   margin-bottom: 8px;
 }
 
@@ -203,15 +241,15 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background-color: #0d0806;
-  border: 1px solid #2a1b16;
-  border-radius: 6px;
+  background-color: #120e0d;
+  border: 1px solid #342e2c;
+  border-radius: 8px;
   padding: 12px;
   transition: border-color 0.2s ease;
 }
 
 .fgr-input-wrap:focus-within {
-  border-color: #f4623a;
+  border-color: #82aaf2;
 }
 
 .fgr-input {
@@ -221,17 +259,18 @@
   font-size: 13px;
   letter-spacing: 0.3px;
   width: 100%;
-  color: #f2e9e4;
+  color: #f5ece9;
+  font-family: inherit;
 }
 
 .fgr-input::placeholder {
-  color: #5c4d46;
+  color: #746b68;
 }
 
 .fgr-eye-btn {
   background: none;
   border: none;
-  color: #6b5c54;
+  color: #817875;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -239,35 +278,35 @@
 }
 
 .fgr-eye-btn:hover {
-  color: #b3a39b;
+  color: #82aaf2;
 }
 
 .fgr-inline-link {
-  color: #f4623a;
+  color: #82aaf2;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .fgr-inline-link:hover {
-  color: #f4a58a;
+  color: #a5c3fa;
 }
 
 .fgr-submit-btn {
   margin-top: 4px;
-  background-color: #e11d1d;
-  color: #ffffff;
+  background-color: #82aaf2;
+  color: #101a2b;
   font-weight: 700;
   font-size: 14px;
   letter-spacing: 0.5px;
   padding: 14px;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .fgr-submit-btn:hover {
-  background-color: #c81818;
+  background-color: #a5c3fa;
 }
 
 .fgr-submit-btn:active {
@@ -277,13 +316,12 @@
 .fgr-footer-text {
   text-align: center;
   font-size: 14px;
-  color: #b3a39b;
+  color: #a89e9b;
   margin: 24px 0 0;
 }
 
-/* Footer */
 .fgr-footer {
-  border-top: 1px solid #2a1b16;
+  border-top: 1px solid #342e2c;
   padding: 40px 80px;
   display: flex;
   align-items: flex-start;
@@ -294,7 +332,7 @@
 
 .fgr-footer-tagline {
   font-size: 13px;
-  color: #6b5c54;
+  color: #817875;
   margin-top: 10px;
   line-height: 1.6;
 }
@@ -303,7 +341,7 @@
   display: flex;
   gap: 24px;
   font-size: 14px;
-  color: #b3a39b;
+  color: #a89e9b;
   align-self: center;
 }
 
@@ -314,16 +352,15 @@
 }
 
 .fgr-footer-links a:hover {
-  color: #ffffff;
+  color: #82aaf2;
 }
 
 .fgr-copyright {
   font-size: 12px;
-  color: #6b5c54;
+  color: #817875;
   align-self: center;
 }
 
-/* Responsive */
 @media (max-width: 1024px) {
   .fgr-main {
     grid-template-columns: 1fr;
@@ -331,6 +368,10 @@
 }
 
 @media (max-width: 768px) {
+  .fgr-nav {
+    padding: 16px 20px;
+  }
+
   .fgr-nav-links {
     display: none;
   }

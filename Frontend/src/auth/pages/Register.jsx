@@ -85,7 +85,9 @@ const Register = () => {
     <div className="fgr-page">
       {/* Nav */}
       <nav className="fgr-nav">
-        <div className="fgr-logo">FILL GAP</div>
+        <div className="fgr-logo">
+          FILL <span className="fgr-logo-gap">GAP</span>
+        </div>
 
         <div className="fgr-nav-actions">
           <Link to="/login" className="fgr-signin-link">
@@ -107,7 +109,7 @@ const Register = () => {
           </div>
 
           <h1 className="fgr-hero-title">
-            <em>Fill</em> the <em>Gap</em> Today. Shape Tomorrow.
+            <em className="fgr-hero-title-red">Fill</em> the <em className="fgr-hero-title-blue">Gap</em> Today. Shape Tomorrow.
             <br />
           </h1>
 
@@ -119,7 +121,7 @@ const Register = () => {
 
           <div className="fgr-features">
             <div className="fgr-feature">
-              <div className="fgr-feature-icon">
+              <div className="fgr-feature-icon-red">
                 <FileText size={20} />
               </div>
               <div>
@@ -134,7 +136,7 @@ const Register = () => {
             </div>
 
             <div className="fgr-feature">
-              <div className="fgr-feature-icon">
+              <div className="fgr-feature-icon-blue">
                 <BarChart3 size={20} />
               </div>
               <div>
@@ -230,7 +232,9 @@ const Register = () => {
       {/* Footer */}
       <footer className="fgr-footer">
         <div>
-          <div className="fgr-logo">FILL GAP</div>
+          <div className="fgr-logo">
+            FILL <span className="fgr-logo-gap">GAP</span>
+          </div>
           <p className="fgr-footer-tagline">
             Forging the next generation of high-
             <br />
