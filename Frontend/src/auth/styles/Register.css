@@ -54,7 +54,7 @@
 }
 
 .fgr-signin-link:hover {
-  color: #82aaf2;
+  color: #ff8d76;
 }
 
 .fgr-btn-primary {
@@ -293,7 +293,7 @@
 
 .fgr-submit-btn {
   margin-top: 4px;
-  background-color: #82aaf2;
+  background-color: #f5ece9;
   color: #101a2b;
   font-weight: 700;
   font-size: 14px;
@@ -303,10 +303,6 @@
   border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.fgr-submit-btn:hover {
-  background-color: #a5c3fa;
 }
 
 .fgr-submit-btn:active {
