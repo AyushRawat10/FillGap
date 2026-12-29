@@ -357,7 +357,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background-color: #82aaf2;
+  background-color: #f5ece9;
   color: #101a2b;
   font-size: 14px;
   font-weight: 700;
@@ -366,10 +366,6 @@
   border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.fgid-analyze-btn:hover {
-  background-color: #a5c3fa;
 }
 
 .fgid-analyze-btn:active {
