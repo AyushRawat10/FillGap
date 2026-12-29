@@ -137,6 +137,10 @@
 }
 
 .fgid-red {
+  color: #fb6a4c;
+}
+
+.fgid-blue {
   color: #82aaf2;
 }
 
@@ -200,14 +204,8 @@
 
 .fgid-badge-required {
   background-color: rgba(130, 170, 242, 0.10);
-  color: #82aaf2;
+  color: #fb6a4c;
   border: 1px solid rgba(130, 170, 242, 0.3);
-}
-
-.fgid-badge-muted {
-  background-color: #1f1b19;
-  color: #a89e9b;
-  border: 1px solid #342e2c;
 }
 
 .fgid-textarea {
@@ -327,7 +325,7 @@
 }
 
 .fgid-notice-icon {
-  color: #82aaf2;
+  color: #e11d1d;
   flex-shrink: 0;
   margin-top: 2px;
 }

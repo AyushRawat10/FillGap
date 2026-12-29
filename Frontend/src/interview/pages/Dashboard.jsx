@@ -78,7 +78,7 @@ const Dashboard = () => {
         {/* Heading */}
         <div className="fgid-heading">
           <h1>
-            Create Your Custom <span className="fgid-red">Interview Plan</span>
+            Create Your <span className="fgid-red">Custom</span> <span className="fgid-blue">Interview Plan</span>
           </h1>
           <p>
             Let our AI analyze the job requirements and your unique profile to
@@ -122,7 +122,7 @@ const Dashboard = () => {
 
               <div className="fgid-subhead-row">
                 <span className="fgid-subhead">Upload Resume</span>
-                <span className="fgid-badge fgid-badge-muted">
+                <span className="fgid-badge fgid-badge-required">
                   BEST RESULTS
                 </span>
               </div>
