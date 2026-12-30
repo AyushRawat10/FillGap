@@ -69,7 +69,9 @@ const Navbar = () => {
     <>
       <nav className="fgic-dash-nav">
         <div className="fgic-dash-left">
-          <span className="fgic-dash-logo">FILL GAP</span>
+          <div className="fgic-dash-logo">
+            FILL <span className="fgic-dash-logo-gap">GAP</span>
+          </div>
         </div>
 
         <div className="fgic-dash-right" ref={dropdownRef}>
