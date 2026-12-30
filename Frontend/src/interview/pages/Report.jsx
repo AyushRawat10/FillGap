@@ -229,7 +229,7 @@ const Report = () => {
                   <div className="fgir-roadmap-marker">
                     <CircleDot
                       size={18}
-                      className={`fgir-roadmap-icon fgir-roadmap-icon-current`}
+                      className={index % 2 === 0 ? "fgir-roadmap-icon-blue" : "fgir-roadmap-icon-red"}
                     />
                     {!isLast && <div className="fgir-roadmap-line" />}
                   </div>

@@ -98,7 +98,7 @@
   font-family: "Jost", sans-serif;
   font-size: 18px;
   font-weight: 700;
-  color: #82aaf2;
+  color: #fb6a4c;
   margin: 0 0 24px;
 }
 
@@ -225,15 +225,15 @@
 }
 
 .fgir-priority-high {
-  background-color: rgba(251, 106, 76, 0.12);
-  color: #fb6a4c;
-  border: 1px solid rgba(251, 106, 76, 0.3);
+  background-color: rgba(239, 68, 68, 0.12);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.3);
 }
 
 .fgir-priority-medium {
-  background-color: rgba(130, 170, 242, 0.10);
-  color: #82aaf2;
-  border: 1px solid rgba(130, 170, 242, 0.25);
+  background-color: rgba(245, 158, 11, 0.12);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.25);
 }
 
 .fgir-priority-low {
@@ -378,8 +378,12 @@
   margin: 2px 0;
 }
 
-.fgir-roadmap-icon-current {
+.fgir-roadmap-icon-blue {
   color: #82aaf2;
+}
+
+.fgir-roadmap-icon-red {
+  color: #fb6a4c;
 }
 
 .fgir-roadmap-title {
