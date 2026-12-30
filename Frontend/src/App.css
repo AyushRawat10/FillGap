@@ -53,12 +53,12 @@ input:-webkit-autofill:active {
   letter-spacing: 1px;
 }
 
-.fgr-dash-logo-gap {
+.fgic-dash-logo-gap {
   position: relative;
   display: inline-block;
 }
 
-.fgr-dash-logo-gap::after {
+.fgic-dash-logo-gap::after {
   content: "";
   position: absolute;
   left: 0;
