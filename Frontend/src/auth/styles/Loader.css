@@ -10,8 +10,8 @@
   min-height: 100vh;
   height: 100%;
   width: 100%;
-  background-color: #0d0806;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #120e0d;
+  font-family: "Radio Canada Big", sans-serif;
 }
 
 .cn-loader-ring {
@@ -19,8 +19,8 @@
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  border: 3px solid #2a1b16;
-  border-top-color: #f4623a;
+  border: 3px solid #342e2c;
+  border-top-color: #82aaf2;
   animation: cn-spin 0.9s linear infinite;
 }
 
@@ -32,12 +32,12 @@
   bottom: 8px;
   border-radius: 50%;
   border: 3px solid transparent;
-  border-top-color: #f4a58a;
+  border-top-color: #fb6a4c;
   animation: cn-spin-reverse 1.4s linear infinite;
 }
 
 .cn-loader-text {
-  color: #b3a39b;
+  color: #a89e9b;
   font-size: 14px;
   letter-spacing: 0.5px;
   animation: cn-pulse 1.5s ease-in-out infinite;
